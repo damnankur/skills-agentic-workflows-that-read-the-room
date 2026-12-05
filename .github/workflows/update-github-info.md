@@ -9,14 +9,14 @@ permissions:
   issues: read
   contents: read
   pull-requests: read
-  copilot-requests: none
 strict: true
 engine:
-  id: copilot
-  model: gpt-5.3-codex
-  copilot-sdk: true 
+  id: gemini
+  model: gemini-2.5-flash
 network:
   allowed:
+    - defaults
+    - generativelanguage.googleapis.com
     - github.blog
     - github.com
     - awesome-copilot.github.com
