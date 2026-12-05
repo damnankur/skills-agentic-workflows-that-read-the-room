@@ -13,8 +13,8 @@ permissions:
 strict: true
 engine:
   id: copilot
-  model-provider: github
-  copilot-sdk: true
+  model: gpt-5.3-codex
+  copilot-sdk: true 
 network:
   allowed:
     - github.blog
