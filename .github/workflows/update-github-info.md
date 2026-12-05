@@ -9,9 +9,11 @@ permissions:
   issues: read
   contents: read
   pull-requests: read
+  copilot-requests: none
 strict: true
 engine:
   id: copilot
+  model-provider: github
   copilot-sdk: true
 network:
   allowed:
