@@ -12,7 +12,7 @@ permissions:
 strict: true
 engine:
   id: gemini
-  model: gemini-2.5-flash
+  model: gemini-3.5-flash-lite
 network:
   allowed:
     - defaults
@@ -27,6 +27,7 @@ tools:
     mode: gh-proxy
     toolsets: [default]
 safe-outputs:
+  threat-detection: false
   create-pull-request:
     title-prefix: "[GitHub Info] "
     draft: false
